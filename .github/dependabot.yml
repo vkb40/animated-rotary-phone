@@ -1,6 +1,17 @@
 version: 2
 updates:
-  - package-ecosystem: "npm" # Replace with your package manager (e.g., pip, maven, etc.)
-    directory: "/"           # Directory where the dependencies are located
+  # Keep npm dependencies up-to-date
+  - package-ecosystem: "npm"
+    directory: "/"
     schedule:
-      interval: "weekly"     # Frequency of updates (daily, weekly, monthly)
+      interval: "weekly"
+  # Keep GitHub Actions up-to-date
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+  # Keep Docker dependencies up-to-date
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "monthly"
